@@ -3,7 +3,7 @@
 ![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fgongsoonyee&label=&icon=github&color=%23198754&message=&style=flat&tz=localtime)
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=gongsoonyee" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api?username=gongsoonyee&include_all_commits=true&theme=vue" height="150" />
   <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=gongsoonyee" height="150" />
 </div>
 
