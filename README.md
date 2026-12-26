@@ -2,8 +2,10 @@
 
 ![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fgongsoonyee&label=&icon=github&color=%23198754&message=&style=flat&tz=localtime)
 
-![Seungah's GitHub stats](https://github-readme-stats.vercel.app/api?username=gongsoonyee&show_icons=true&theme=radical)
-[![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=gongsoonyee)](https://solved.ac/gongsoonyee/)
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=gongsoonyee" height="150" />
+  <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=gongsoonyee" height="150" />
+</div>
 
 # 💪Skills
 
